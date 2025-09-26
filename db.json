@@ -1,0 +1,43 @@
+{
+  "pages": [
+    {
+      "id": "ddd5",
+      "story": " yes",
+      "date": "9/26/2025",
+      "owner": "akshara@gmail.com"
+    },
+    {
+      "id": "33a4",
+      "story": " no",
+      "date": "9/26/2025",
+      "owner": "aswin@gmail.com"
+    },
+    {
+      "id": "b49a",
+      "story": " 123",
+      "date": "9/26/2025",
+      "owner": "akshara@gmail.com"
+    },
+    {
+      "favourite": true,
+      "id": "ab61"
+    },
+    {
+      "id": "c689",
+      "story": " I have successfully deployed two projects today.",
+      "date": "9/26/2025",
+      "owner": "revathy@gmail.com"
+    },
+    {
+      "favourite": true,
+      "id": "367d"
+    },
+    {
+      "story": " I won a quiz competition today!",
+      "date": "9/26/2025",
+      "owner": "revathy@gmail.com",
+      "id": "fkLXIl4"
+    }
+  ],
+  "mydiary": []
+}
